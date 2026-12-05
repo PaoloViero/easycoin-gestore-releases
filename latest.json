@@ -1,11 +1,11 @@
 {
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUjdrRDVNYU9YRE1aaW0zYlJTdTlxR0FJbzgzZzZITHk5QTNlSXRTWURFOWxCb2NraDR4UytkcC9mWTJPdndZKytBTkF1Ry9URFFLUFpDTkVMRE1JT3NNTEhjM1NzdXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg4NTAyMTY3CWZpbGU6RWFzeUNvaW4gR2VzdG9yZV8wLjEuMl94NjQtc2V0dXAuZXhlCkVTK0JRNjgvNEZWbXkvQ2R3U3JuMzZTVys2UUpXMHRHMkpEeWg2TzRGUTNSNEJ4SmhQMlgyelk3YkdkUjNtaG9oOXd5akE5a29WTk9JaGUzSWUxdEN3PT0K",
-                                             "url":  "https://github.com/PaoloViero/easycoin-gestore-releases/releases/download/v0.1.2/EasyCoin.Gestore_0.1.2_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUjdrRDVNYU9YREEvQW9RVllNK0lZT0h2ak5NZGRXS01ONjJJR0prdERVZGVWWFEzMDlNbmJUSW9VMGYycjJZdjhtRVNxTkhNYWVFRDd2eUxEWnJwZEtxSG1POE1NNmdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDE4MjU1CWZpbGU6RWFzeUNvaW4gR2VzdG9yZV8wLjEuM194NjQtc2V0dXAuZXhlCm9JQmlBQXEwZUYrU2QreTRqL0Z5NFUrUzVpQnVVOVAzOFAzTDA3ckZqaUgreE02T3R1M3ZJYzIzM1pIZHZ1TmY5SGFyY2xhTXNQV1VUUjRTcWZMUEN3PT0K",
+                                             "url":  "https://github.com/PaoloViero/easycoin-gestore-releases/releases/download/v0.1.3/EasyCoin.Gestore_0.1.3_x64-setup.exe"
                                          }
                   },
-    "pub_date":  "2026-09-04T06:09:49Z",
-    "version":  "0.1.2",
+    "pub_date":  "2026-12-05T07:55:29Z",
+    "version":  "0.1.3",
     "notes":  "Nuova versione di EasyCoin Gestore."
 }
