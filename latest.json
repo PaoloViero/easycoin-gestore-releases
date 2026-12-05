@@ -1,11 +1,11 @@
 {
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUjdrRDVNYU9YREdiV0piS0tSVnRJWUxQT3NFY1U2RzkyWVFFd2NrOVNvQ011cW5yUUZVdUlMRit6WWh0aElYWjNqR2lvQ3lZOEFZTEg4VE1uY1NNQ1BVeWliOU5sSVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDcwOTY1CWZpbGU6RWFzeUNvaW4gR2VzdG9yZV8wLjEuNF94NjQtc2V0dXAuZXhlCm0wSGNYeFgrVGNIdVNPcDhzK1grWkF5RVRTdlBTVHZZU2pacHpKTkJPbDZZbGlyNnVKbis3MndrUm5vUWltOUpzT3dwNUxQU0pwZk9UTzNOSitPaUJ3PT0K",
-                                             "url":  "https://github.com/PaoloViero/easycoin-gestore-releases/releases/download/v0.1.4/EasyCoin.Gestore_0.1.4_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUjdrRDVNYU9YREpCcVBDZThoelNEN01YOEFqeGo3WncrM09ibEJVQzJyUDBmbnBxWnRHWnlBWmRLRkpLL2ZLT29SVXBQYk5vZU1MUkZTM3l6QSsyb3J0RWh3aXZNemdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDcyMzE3CWZpbGU6RWFzeUNvaW4gR2VzdG9yZV8wLjEuNV94NjQtc2V0dXAuZXhlCnNhaXNkaTdGNkwxdG5nKzZUSlRQL1Z5OVZXdVRINGFRVlBLbTQyenpFdjNpUGNrQ0N1emszZ2N5eGZYdHVkWmRWZzRHTUZLMlBXczkvNUlDa3VseUJRPT0K",
+                                             "url":  "https://github.com/PaoloViero/easycoin-gestore-releases/releases/download/v0.1.5/EasyCoin.Gestore_0.1.5_x64-setup.exe"
                                          }
                   },
-    "pub_date":  "2026-12-05T11:43:06Z",
-    "version":  "0.1.4",
-    "notes":  "Grafico: totale di tutti i giochi accanto a Torna al Report."
+    "pub_date":  "2026-12-05T12:05:33Z",
+    "version":  "0.1.5",
+    "notes":  "Aggiornamento automatico all\u0027avvio, senza pulsante."
 }
